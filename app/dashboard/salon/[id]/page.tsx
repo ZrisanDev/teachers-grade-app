@@ -193,12 +193,23 @@ export default function SalonDetailPage() {
               <UsersIcon className="size-5" />
               Alumnos ({students.length})
             </CardTitle>
-            <Link href={importUrl}>
-              <Button className="h-10 gap-2 px-4 text-base font-semibold">
-                <PlusIcon className="size-4" />
-                Agregar alumnos
-              </Button>
-            </Link>
+            <div className="flex gap-2">
+              <Link href={`/dashboard/notas?classroomId=${classroomId}`}>
+                <Button
+                  variant="outline"
+                  className="h-10 gap-2 px-4 text-base font-semibold"
+                >
+                  <GraduationCapIcon className="size-4" />
+                  Ir a Notas
+                </Button>
+              </Link>
+              <Link href={importUrl}>
+                <Button className="h-10 gap-2 px-4 text-base font-semibold">
+                  <PlusIcon className="size-4" />
+                  Agregar alumnos
+                </Button>
+              </Link>
+            </div>
           </CardHeader>
           <CardContent>
             {students.length === 0 ? (

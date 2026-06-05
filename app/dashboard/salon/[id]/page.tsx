@@ -26,6 +26,7 @@ import {
   TrashIcon,
   Loader2Icon,
   GraduationCapIcon,
+  CalendarCheckIcon,
   PlusIcon,
 } from 'lucide-react';
 import { toast } from 'sonner';
@@ -201,6 +202,15 @@ export default function SalonDetailPage() {
                 >
                   <GraduationCapIcon className="size-4" />
                   Ir a Notas
+                </Button>
+              </Link>
+              <Link href={`/dashboard/asistencia?classroomId=${classroomId}`}>
+                <Button
+                  variant="outline"
+                  className="h-10 gap-2 px-4 text-base font-semibold"
+                >
+                  <CalendarCheckIcon className="size-4" />
+                  Ir a Asistencia
                 </Button>
               </Link>
               <Link href={importUrl}>
